@@ -5,7 +5,7 @@ A masculine/unisex jewelry website I built as my web development project. The id
 
 Ornamenta lets you browse handcrafted jewelry, search through API-fetched products, save favorites, toggle dark/light mode, and more.
 
-**Live Site:** [https://nottkushagra.github.io/Ornamenta/](https://nottkushagra.github.io/Ornamenta/)
+**Live Site:** [https://revki.me/Ornamenta/](https://revki.me/Ornamenta/)
 
 ---
 
@@ -29,7 +29,7 @@ Ornamenta lets you browse handcrafted jewelry, search through API-fetched produc
 - HTML, CSS, JavaScript (vanilla, no frameworks)
 - [DummyJSON API](https://dummyjson.com) for product data
 - Google Fonts (Playfair Display + Inter)
-- Deployed on GitHub Pages
+- Deployed on Vercel (`revki.me/Ornamenta/`)
 
 ## Project Structure
 
